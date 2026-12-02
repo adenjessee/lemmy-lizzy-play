@@ -1,0 +1,42 @@
+{
+ "width": 560,
+ "height": 826,
+ "parts": {
+  "body": {
+   "image": "rig-lizzyRide.body.webp",
+   "x": 1,
+   "y": 1,
+   "w": 513,
+   "h": 824
+  },
+  "hind": {
+   "image": "rig-lizzyRide.hind.webp",
+   "x": 132,
+   "y": 383,
+   "w": 227,
+   "h": 162
+  },
+  "fore": {
+   "image": "rig-lizzyRide.fore.webp",
+   "x": 276,
+   "y": 155,
+   "w": 283,
+   "h": 127
+  },
+  "farHind": {
+   "image": "rig-lizzyRide.farHind.webp",
+   "x": 147,
+   "y": 424,
+   "w": 98,
+   "h": 124
+  },
+  "farFore": {
+   "image": "rig-lizzyRide.farFore.webp",
+   "x": 277,
+   "y": 271,
+   "w": 186,
+   "h": 125
+  }
+ },
+ "faces": {}
+}
